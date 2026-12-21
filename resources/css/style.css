@@ -231,6 +231,7 @@ code { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; background: 
 /* GAMES GRID */
 .games-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .games-grid--two { grid-template-columns: repeat(2, 1fr); max-width: 920px; margin: 0 auto; }
+.games-grid--four { grid-template-columns: repeat(4, 1fr); max-width: 1200px; margin: 0 auto; }
 .game-card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   overflow: hidden; display: flex; flex-direction: column;
