@@ -229,7 +229,7 @@ code { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; background: 
 .filter-btn.active { background: var(--accent); border-color: var(--accent); color: #0a0a0a; box-shadow: 0 6px 18px rgba(214,228,0,0.28); }
 
 /* GAMES GRID */
-.games-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+
 .games-grid--two { grid-template-columns: repeat(2, 1fr); max-width: 920px; margin: 0 auto; }
 .games-grid--four { grid-template-columns: repeat(4, 1fr); max-width: 1200px; margin: 0 auto; }
 .game-card {
@@ -422,7 +422,7 @@ code { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; background: 
   .desktop-nav { display: none; }
   .menu-button { display: grid; }
   .hero-inner { grid-template-columns: 1fr; gap: 28px; }
-  .games-grid { grid-template-columns: 1fr 1fr; }
+  
   .games-grid--two { grid-template-columns: 1fr; max-width: 520px; }
   .about-grid { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
