@@ -430,7 +430,8 @@ code { font-family: 'JetBrains Mono', monospace; font-size: 0.85em; background: 
 }
 @media (max-width: 640px) {
   .hero { padding-top: calc(var(--header-h) + 24px); }
-  .games-grid, .games-grid--two { grid-template-columns: 1fr; }
+  .games-grid { grid-template-columns: repeat(4, 1fr); }
+.games-grid--two { grid-template-columns: repeat(2, 1fr); }
   .team-grid { grid-template-columns: 1fr; }
   .newsletter-form { flex-direction: column; }
   .hero-stats { gap: 18px; }
